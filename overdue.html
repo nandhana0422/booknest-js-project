@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <h2> BookNest</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="books.html">Manage Books</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="issue.html">Issue Books</a></li>
+                <li><a href="history.html">Transaction History</a></li>
+                <li><a href="overdue.html" class="active">Overdue Books</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <div class="page-header">
+            <h1>Overdue Books</h1>
+            <p>Monitor books that have not been returned on time.</p>
+        </div>
+
+
+        <!-- Summary Cards -->
+        <div class="overdue-stats">
+
+            <div class="overdue-card">
+                <h3>Total Overdue Books</h3>
+                <h2 id="overdueCount">0</h2>
+            </div>
+
+            <div class="overdue-card">
+                <h3>Students with Overdue Books</h3>
+                <h2 id="overdueStudents">0</h2>
+            </div>
+
+        </div>
+
+
+        <!-- Search Section -->
+        <div class="overdue-search">
+
+            <input
+                type="text"
+                id="searchOverdue"
+                placeholder="Search by book name or student name..."
+            >
+
+        </div>
+
+
+        <!-- Overdue Books Table -->
+        <div class="overdue-section">
+
+            <h2>Overdue Transactions</h2>
+
+            <div class="overdue-table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>Book Name</th>
+                            <th>Student Name</th>
+                            <th>Issue Date</th>
+                            <th>Return Date</th>
+                            <th>Overdue Days</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="overdueBookList">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="overdue.js"></script>
+</body>
+</html>

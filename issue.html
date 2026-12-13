@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <h2> BookNest</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="books.html">Manage Books</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="issue.html" class="active">Issue Books</a></li>
+                <li><a href="history.html">Transaction History</a></li>
+                <li><a href="overdue.html">Overdue Books</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Header -->
+        <div class="header">
+
+            <div>
+                <h1>Issue Books</h1>
+                <p>Issue books to registered students and manage returns.</p>
+            </div>
+
+            <div class="admin-info">
+                 Admin
+            </div>
+
+        </div>
+
+
+        <!-- Issue Book Form -->
+        <div class="recent-activities">
+
+            <h2>Issue a Book</h2>
+
+            <form id="issueForm">
+
+                <div>
+                    <label for="studentSelect">Select Student</label>
+                    <select id="studentSelect" required>
+                        <option value="">Choose Student</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="bookSelect">Select Book</label>
+                    <select id="bookSelect" required>
+                        <option value="">Choose Book</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="issueDate">Issue Date</label>
+                    <input type="date" id="issueDate" required>
+                </div>
+
+                <div>
+                    <label for="returnDate">Return Date</label>
+                    <input type="date" id="returnDate" required>
+                </div>
+
+                <button type="submit">Issue Book</button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Issued Books List -->
+        <div class="recent-activities">
+
+            <h2>Currently Issued Books</h2>
+
+            <!-- Search -->
+            <div class="search-section">
+
+                <input
+                    type="text"
+                    id="searchIssue"
+                    placeholder="Search by book title or student name..."
+                >
+
+            </div>
+
+
+            <!-- Issued Books Table -->
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Issue ID</th>
+                        <th>Book Title</th>
+                        <th>Student Name</th>
+                        <th>Issue Date</th>
+                        <th>Return Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="issuedBookList">
+
+                    <!-- Issued book records will appear here -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+  
+    <script src="issue.js"></script>
+</body>
+</html>

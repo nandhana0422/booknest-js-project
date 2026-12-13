@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #172b4d;
+    color: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.nav-text {
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+
+/* Hero Section */
+
+.hero {
+    flex: 1;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.welcome-text {
+    color: #b47b36;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #172b4d;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+    color: #666;
+    font-size: 16px;
+}
+
+
+/* Login Cards */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 55px;
+    flex-wrap: wrap;
+}
+
+.login-card {
+    background: white;
+    width: 320px;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.login-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.13);
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.login-card h2 {
+    font-size: 25px;
+    color: #172b4d;
+    margin-bottom: 15px;
+}
+
+.login-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 70px;
+}
+
+
+/* Login Button */
+
+.login-btn {
+    display: inline-block;
+    background: #172b4d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #b47b36;
+}
+
+
+/* Footer */
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .login-container {
+        gap: 20px;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}

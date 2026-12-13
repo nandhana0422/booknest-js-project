@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2> BookNest</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="books.html">Manage Books</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="issue.html">Issue Books</a></li>
+                <li><a href="history.html">Transaction History</a></li>
+                <li><a href="overdue.html">Overdue Books</a></li>
+            </ul>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>Manage Books</h1>
+                <p>Add, update and manage your library collection.</p>
+            </div>
+
+            <div class="admin-info">
+                 Admin
+            </div>
+        </header>
+
+        <!-- Add Book Section -->
+        <section class="recent-activities">
+
+            <h2>Add New Book</h2>
+
+            <form id="bookForm">
+
+                <label>Book Title</label>
+                <input type="text" id="bookTitle" placeholder="Enter book title" required>
+
+                <label>Author Name</label>
+                <input type="text" id="authorName" placeholder="Enter author name" required>
+
+                <label>Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Fiction</option>
+                    <option>Science</option>
+                    <option>Technology</option>
+                    <option>History</option>
+                    <option>Education</option>
+                    <option>Other</option>
+                </select>
+
+                <label>ISBN Number</label>
+                <input type="text" id="isbn" placeholder="Enter ISBN number" required>
+
+                <label>Quantity</label>
+                <input type="number" id="quantity" min="1" placeholder="Enter quantity" required>
+
+                <button type="submit">Add Book</button>
+
+            </form>
+
+        </section>
+
+        <!-- Book List -->
+        <section class="recent-activities">
+
+            <h2>Book Collection</h2>
+
+            <!-- Search -->
+            <div class="search-section">
+                <input type="search" id="searchBook"
+                    placeholder="Search by book title or author...">
+
+                <select id="filterCategory">
+                    <option value=""> All Categories</option>
+                    <option>Fiction</option>
+                    <option>Science</option>
+                    <option>Technology</option>
+                    <option>History</option>
+                    <option>Education</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <!-- Books Table -->
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Book ID</th>
+                        <th>Book Title</th>
+                        <th>Author</th>
+                        <th>Category</th>
+                        <th>ISBN</th>
+                        <th>Quantity</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookList">
+
+                    <!-- Books will be displayed using JavaScript -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="books.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="student-dashboard-body">
+
+
+    <!-- Sidebar -->
+
+    <div class="student-sidebar">
+
+        <div class="student-logo">
+
+            <h2> BookNest</h2>
+
+            <p>Student Portal</p>
+
+        </div>
+
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="#studentDashboard" class="student-nav-link active">
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#browseBooks" class="student-nav-link">
+                        Browse Books
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#myBooks" class="student-nav-link">
+                        My Issued Books
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#myHistory" class="student-nav-link">
+                        Borrowing History
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <button id="studentLogout">Logout</button>
+
+    </div>
+
+
+    <!-- Main Content -->
+
+    <div class="student-main-content">
+
+
+        <!-- Dashboard -->
+
+        <section id="studentDashboard" class="student-section">
+
+            <div class="student-welcome">
+
+                
+                <div class="welcome-text">
+                <h1>Welcome, <span id="welcomeStudent"></span>!</h1>
+
+                <p>Here's an overview of your library activity.</p>
+                </div>
+
+                <a href="index.html" class="home-btn">Home</a>
+            </div>
+
+
+            <div class="student-stats">
+
+                <div class="student-stat-card">
+
+                    <h3>Currently Issued</h3>
+
+                    <h2 id="myIssuedCount">0</h2>
+
+                </div>
+
+
+                <div class="student-stat-card">
+
+                    <h3>Returned Books</h3>
+
+                    <h2 id="myReturnedCount">0</h2>
+
+                </div>
+
+
+                <div class="student-stat-card">
+
+                    <h3>Overdue Books</h3>
+
+                    <h2 id="myOverdueCount">0</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="student-profile">
+
+                <h2>My Profile</h2>
+
+                <div class="profile-details">
+
+                    <p><strong>Student ID:</strong> <span id="profileId"></span></p>
+
+                    <p><strong>Name:</strong> <span id="profileName"></span></p>
+
+                    <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+
+                    <p><strong>Phone:</strong> <span id="profilePhone"></span></p>
+
+                    <p><strong>Department:</strong> <span id="profileDepartment"></span></p>
+
+                    <p><strong>Year:</strong> <span id="profileYear"></span></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Browse Books -->
+
+        <section id="browseBooks" class="student-section">
+
+            <h1>Browse Books</h1>
+
+            <p>Explore books available in your library.</p>
+
+
+            <input
+                type="text"
+                id="studentBookSearch"
+                placeholder="Search by book title or author..."
+                class="student-search"
+            >
+
+
+            <div id="studentBookList" class="student-book-grid"></div>
+
+        </section>
+
+
+        <!-- My Issued Books -->
+
+        <section id="myBooks" class="student-section">
+
+            <h1>My Issued Books</h1>
+
+            <p>Check your currently borrowed books and return dates.</p>
+
+
+            <div class="student-table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Book Name</th>
+                            <th>Issue Date</th>
+                            <th>Return Date</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="myIssuedBookList"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Borrowing History -->
+
+        <section id="myHistory" class="student-section">
+
+            <h1>Borrowing History</h1>
+
+            <p>View your previous book transactions.</p>
+
+
+            <div class="student-table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>Book Name</th>
+                            <th>Issue Date</th>
+                            <th>Return Date</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="myHistoryList"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+
+    <script src="stu_portal.js"></script>
+</body>
+</html>

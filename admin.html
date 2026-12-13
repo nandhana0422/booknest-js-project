@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2> BookNest</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="books.html">Manage Books</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="issue.html">Issue Books</a></li>
+                <li><a href="history.html">Transaction History</a></li>
+                <li><a href="overdue.html">Overdue Books</a></li>
+                
+            </ul>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to BookNest Library Management System</p>
+            </div>
+
+            <div class="admin-info">
+                <a href="index.html" class="home-btn">Home</a>
+                <span> Admin</span>
+            </div>
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h2>Hello, Librarian! </h2>
+            <p>Manage your library books, students and borrowing activities easily.</p>
+        </section>
+
+        <!-- Statistics Cards -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <h3>Total Books</h3>
+                <h2 id="totalBooks">0</h2>
+                <p>Books in the library</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Available Books</h3>
+                <h2 id="availableBooks">0</h2>
+                <p>Books available for borrowing</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Issued Books</h3>
+                <h2 id="issuedBooks">0</h2>
+                <p>Books currently borrowed</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+                <p>Registered library members</p>
+            </div>
+
+        </section>
+
+        <!-- Recent Transactions -->
+        <section class="recent-activities">
+
+            <h2>Recently Issued Books</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Book Name</th>
+                        <th>Student Name</th>
+                        <th>Issue Date</th>
+                        <th>Return Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="recentBooks">
+
+                    <tr>
+                        <td colspan="5">No transactions available.</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </section>
+
+        
+
+    </main>
+    <script src="admin.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="student-login-body">
+
+    <div class="student-login-container">
+
+        <div class="student-login-header">
+
+            <h1> BookNest</h1>
+
+            <p>Student Portal</p>
+
+            <h2>Welcome Back!</h2>
+
+            <p>Login to access your library account.</p>
+
+        </div>
+
+
+        <form id="studentLoginForm">
+
+            <div class="student-input-group">
+
+                <label>Student ID</label>
+
+                <input
+                    type="text"
+                    id="loginStudentId"
+                    placeholder="Enter Student ID"
+                    required
+                >
+
+            </div>
+
+
+            <div class="student-input-group">
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter registered email"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit">Login</button>
+
+        </form>
+
+
+        <p id="loginMessage"></p>
+
+        <div class="login-footer">
+
+            <a href="index.html">Back to Home</a>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="stu_portal.js"></script>
+</body>
+</html>

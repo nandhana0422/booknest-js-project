@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <h2> BookNest</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="books.html">Manage Books</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="issue.html">Issue Books</a></li>
+                <li><a href="history.html" class="active">Transaction History</a></li>
+                <li><a href="overdue.html">Overdue Books</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Header -->
+        <div class="header">
+
+            <div>
+                <h1>Transaction History</h1>
+                <p>View and manage all book issue and return transactions.</p>
+            </div>
+
+            <div class="admin-info">
+                 Admin
+            </div>
+
+        </div>
+
+
+        <!-- Transaction Summary -->
+        <div class="dashboard-cards">
+
+            <div class="card">
+                <h3>Total Transactions</h3>
+                <h2 id="totalTransactions">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Currently Issued</h3>
+                <h2 id="currentlyIssued">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Returned Books</h3>
+                <h2 id="returnedBooks">0</h2>
+            </div>
+
+        </div>
+
+
+        <!-- Transaction History -->
+        <div class="recent-activities">
+
+            <h2>All Transactions</h2>
+
+            <!-- Search and Filter -->
+            <div class="search-section">
+
+                <input
+                    type="text"
+                    id="searchTransaction"
+                    placeholder="Search by book title or student name..."
+                >
+
+                <select id="filterStatus">
+                    <option value="All">All Transactions</option>
+                    <option value="Issued">Issued</option>
+                    <option value="Returned">Returned</option>
+                </select>
+
+            </div>
+
+
+            <!-- Transaction Table -->
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Transaction ID</th>
+                        <th>Book Title</th>
+                        <th>Student Name</th>
+                        <th>Issue Date</th>
+                        <th>Return Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="transactionList">
+
+                    <!-- Transactions will appear here -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="history.js"></script>
+</body>
+</html>

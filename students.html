@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2> BookNest</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="admin.html">Dashboard</a></li>
+                <li><a href="books.html">Manage Books</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="issue.html">Issue Books</a></li>
+                <li><a href="history.html">Transaction History</a></li>
+                <li><a href="overdue.html">Overdue Books</a></li>
+            </ul>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div>
+                <h1>Student Management</h1>
+                <p>Register and manage library members.</p>
+            </div>
+
+            <div class="admin-info">
+                 Admin
+            </div>
+
+        </header>
+
+        <!-- Add Student Section -->
+        <section class="recent-activities">
+
+            <h2>Register New Student</h2>
+
+            <form id="studentForm">
+
+                <label>Student Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter email address"
+                    required
+                >
+
+                <label>Phone Number</label>
+                <input
+                    type="tel"
+                    id="studentPhone"
+                    placeholder="Enter phone number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <label>Department</label>
+                <select id="department" required>
+
+                    <option value="">Select Department</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="Civil">Civil</option>
+                    <option value="Commerce">Commerce</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+                <label>Year</label>
+                <select id="studentYear" required>
+
+                    <option value="">Select Year</option>
+                    <option value="First Year">First Year</option>
+                    <option value="Second Year">Second Year</option>
+                    <option value="Third Year">Third Year</option>
+                    <option value="Fourth Year">Fourth Year</option>
+
+                </select>
+
+                <button type="submit">Register Student</button>
+
+            </form>
+
+        </section>
+
+        <!-- Student Collection -->
+        <section class="recent-activities">
+
+            <h2>Registered Students</h2>
+
+            <!-- Search -->
+            <div class="search-section">
+
+                <input
+                    type="search"
+                    id="searchStudent"
+                    placeholder="Search by student name or email..."
+                >
+
+                <select id="filterDepartment">
+
+                    <option value="All">All Departments</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="Civil">Civil</option>
+                    <option value="Commerce">Commerce</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+            </div>
+
+            <!-- Students Table -->
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Department</th>
+                        <th>Year</th>
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="studentList">
+
+                    <!-- Student details will be displayed using JavaScript -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="students.js"></script>
+
+
+</body>
+</html>
